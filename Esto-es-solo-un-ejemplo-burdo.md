@@ -1,6 +1,10 @@
 # En esta sección estará el título burdo
 
+se pueden agregar líneas 
+
 ***
+
+como estas para que quede bonito si es que fuera necesario
 
 **aquí esto irá en negrita porque podría representar un título**
 
